@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="public/images/logo-hola-capivara.png" alt="Hola Logo - Capivara" width="500">
 </p>
 
@@ -246,7 +246,7 @@ hola/
 
 ```bash
 # Clonar repositÃ³rio
-git clone git@github.com:inematds/hola.git
+git clone git@github.com:linnoff88-dev/hola.git
 cd hola
 
 # Instalar dependÃªncias
@@ -390,4 +390,4 @@ Proprietary - Todos os direitos reservados.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
