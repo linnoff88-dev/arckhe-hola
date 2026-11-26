@@ -3,7 +3,7 @@
 
 ---
 
-## 1. VISÃO GERAL DO PROJETO
+## 1. VISêO GERAL DO PROJETO
 
 **Objetivo:**  
 Criar uma plataforma de ensino de espanhol para crianças, focada em aprendizado lúdico, progressivo e seguro, que encante as crianças e gere confiança suficiente para que pais e escolas comprem.
@@ -17,10 +17,10 @@ Criar uma plataforma de ensino de espanhol para crianças, focada em aprendizado
 ## 2. PROBLEMA DE MERCADO
 
 ### Problemas atuais identificados:
-- Plataformas genéricas, não pensadas para crianças
+- Plataformas genéricas, nêo pensadas para crianças
 - Aprendizado fragmentado (vocabulário solto)
 - Falta de prova clara de progresso para os pais
-- Baixa retenção infantil
+- Baixa retençêo infantil
 - Métodos frios, pouco afetivos
 - Custo alto de aulas ao vivo
 - Riscos de segurança em plataformas abertas
@@ -30,10 +30,10 @@ Criar uma plataforma de ensino de espanhol para crianças, focada em aprendizado
 ## 3. OPORTUNIDADE
 
 Criar um produto:
-- 100% infantil (não adaptação de adulto)
+- 100% infantil (nêo adaptaçêo de adulto)
 - Guiado por personagens e histórias
-- Com progressão clara em níveis
-- Que equilibre tela + ação + fala
+- Com progressêo clara em níveis
+- Que equilibre tela + açêo + fala
 - Com relatórios simples para pais
 - Viável tecnicamente com recursos atuais (IA + plataformas prontas)
 
@@ -60,7 +60,7 @@ Trilhas de aprendizagem infantil (jornadas), com começo, meio e fim.
 **Características:**
 - Personagem fixo (guia)
 - Missões curtas
-- Repetição previsível
+- Repetiçêo previsível
 - Recompensas visuais
 - Simplicidade extrema
 
@@ -75,8 +75,8 @@ Familiaridade com o espanhol de forma natural.
 
 **Conteúdo:**
 - Sons e palavras básicas
-- Associação imagem + som
-- Repetição guiada
+- Associaçêo imagem + som
+- Repetiçêo guiada
 - Jogos simples
 - 1 personagem
 - 1 tema central
@@ -95,7 +95,7 @@ Familiaridade com o espanhol de forma natural.
 ### NÍVEL 2 — CONECTAR (ASSINATURA FAMÍLIAS)
 
 **Objetivo:**  
-Compreensão e uso inicial do idioma.
+Compreensêo e uso inicial do idioma.
 
 **Conteúdo:**
 - Frases curtas
@@ -120,7 +120,7 @@ Uso funcional do espanhol em contexto.
 
 **Conteúdo:**
 - Situações reais
-- Produção oral básica
+- Produçêo oral básica
 - Atividades criativas
 
 **Produto B2B:**
@@ -135,10 +135,10 @@ Uso funcional do espanhol em contexto.
 
 - Produto 100% infantil
 - Método pedagógico claro
-- Experiência guiada (não solta)
-- IA invisível (apoio, não protagonista)
+- Experiência guiada (nêo solta)
+- IA invisível (apoio, nêo protagonista)
 - Relatórios para pais
-- Afeto, narrativa e repetição
+- Afeto, narrativa e repetiçêo
 - Simplicidade operacional
 
 ---
@@ -148,17 +148,17 @@ Uso funcional do espanhol em contexto.
 - Personagens recorrentes
 - Histórias contínuas
 - Jogos simples
-- Repetição previsível
+- Repetiçêo previsível
 - Reconhecimento visual
-- Fazer (falar, cantar, mover), não apenas assistir
+- Fazer (falar, cantar, mover), nêo apenas assistir
 
 ---
 
 ## 9. PRINCIPAIS RISCOS (E COMO MITIGAR)
 
-| Risco | Mitigação |
+| Risco | Mitigaçêo |
 |-----|----------|
-| Baixa retenção | Aulas curtas + narrativa |
+| Baixa retençêo | Aulas curtas + narrativa |
 | Desconfiança dos pais | Relatórios claros |
 | Sobrecarga da criadora | Começar pequeno |
 | Produto confuso | Simplicidade radical |
@@ -180,7 +180,7 @@ Uso funcional do espanhol em contexto.
 
 ### Mês 3
 - Estrutura de assinatura
-- Expansão de conteúdo
+- Expansêo de conteúdo
 
 ### Mês 4+
 - Proposta para escolas
@@ -188,13 +188,13 @@ Uso funcional do espanhol em contexto.
 
 ---
 
-## 11. O QUE NÃO FAZER NO INÍCIO
+## 11. O QUE NêO FAZER NO INÍCIO
 
 - App próprio
 - Conteúdo para todas as idades
 - Marketing pago agressivo
 - Funcionalidades complexas
-- Comparação direta com grandes plataformas
+- Comparaçêo direta com grandes plataformas
 
 ---
 
@@ -204,7 +204,7 @@ Uso funcional do espanhol em contexto.
 
 ---
 
-## 13. CONCLUSÃO
+## 13. CONCLUSêO
 
 O projeto é:
 - Pedagogicamente sólido
@@ -213,34 +213,34 @@ O projeto é:
 - Emocionalmente conectado às crianças
 - Confiável para pais e escolas
 
-O sucesso não está na tecnologia, mas na experiência, no método e na relação de confiança construída.
+O sucesso nêo está na tecnologia, mas na experiência, no método e na relaçêo de confiança construída.
 
 
 
 ---
 
-# PROMPT DE INSTRUÇÃO – CLAUDE CODE
-## Construção do MVP da Plataforma Infantil de Espanhol
+# PROMPT DE INSTRUÇêO – CLAUDE CODE
+## Construçêo do MVP da Plataforma Infantil de Espanhol
 
 ```text
 Você é um arquiteto de software e desenvolvedor full-stack sênior especializado em produtos educacionais infantis.
 
-Sua tarefa é PROJETAR E CONSTRUIR uma aplicação web simples (MVP), escalável e segura, para ensino de espanhol para crianças de 6 a 12 anos, com foco em experiência lúdica, progressiva e fácil de usar.
+Sua tarefa é PROJETAR E CONSTRUIR uma aplicaçêo web simples (MVP), escalável e segura, para ensino de espanhol para crianças de 6 a 12 anos, com foco em experiência lúdica, progressiva e fácil de usar.
 
 ⚠️ CONTEXTO DO PRODUTO
 - Usuário final: crianças
 - Comprador: pais e escolas
-- Produto educacional guiado por experiência (não curso tradicional)
+- Produto educacional guiado por experiência (nêo curso tradicional)
 - Interface simples, visual limpa, poucos botões
 - Tecnologia deve ser simples, barata e viável
-- IA é apoio invisível (personalização leve), não protagonista
+- IA é apoio invisível (personalizaçêo leve), nêo protagonista
 
 ---
 
 ## 1. OBJETIVO DO MVP
 Criar uma PROVA DE CONCEITO funcional que valide:
 - Engajamento da criança
-- Clareza de progressão
+- Clareza de progressêo
 - Possibilidade de escalar para assinatura e escolas
 
 ---
@@ -263,12 +263,12 @@ Criar uma PROVA DE CONCEITO funcional que valide:
 - Personagem guia fixo
 - Trilhas de aprendizagem
 - Aulas curtas (≈5 minutos)
-- Interação constante (clicar, ouvir, repetir)
+- Interaçêo constante (clicar, ouvir, repetir)
 - Recompensas visuais simples (estrelas, progresso)
 
 ### Para o adulto (pai/professor)
 - Painel simples de acompanhamento
-- Visualização de progresso
+- Visualizaçêo de progresso
 - Relatório básico (palavras aprendidas, aulas concluídas)
 
 ---
@@ -280,10 +280,10 @@ Criar uma PROVA DE CONCEITO funcional que valide:
 - 5 a 8 aulas
 
 Cada aula deve conter:
-- Introdução com personagem
+- Introduçêo com personagem
 - Vocabulário visual + áudio
-- Interação simples (quiz ou jogo leve)
-- Repetição guiada
+- Interaçêo simples (quiz ou jogo leve)
+- Repetiçêo guiada
 - Feedback positivo
 
 ---
@@ -294,21 +294,21 @@ Cada aula deve conter:
 - Cores suaves
 - Pouco texto
 - Ícones grandes
-- Navegação linear
+- Navegaçêo linear
 - Responsivo (tablet e celular)
 
 ---
 
 ## 6. REQUISITOS TÉCNICOS
 
-- Aplicação web responsiva
+- Aplicaçêo web responsiva
 - Front-end moderno (React, Vue ou similar)
 - Back-end simples (Node, Python ou similar)
 - Banco de dados leve
-- Autenticação simples (token por link)
+- Autenticaçêo simples (token por link)
 - Arquitetura preparada para crescimento
 
-⚠️ Não criar app mobile nativo agora.
+⚠️ Nêo criar app mobile nativo agora.
 
 ---
 
@@ -340,7 +340,7 @@ O desenvolvedor deve:
 3. Desenhar os fluxos principais (criança e adulto)
 4. Definir a estrutura de pastas
 5. Criar exemplos de componentes principais
-6. Explicar a evolução do MVP para assinatura e escolas
+6. Explicar a evoluçêo do MVP para assinatura e escolas
 
 ⚠️ Priorizar simplicidade, clareza e viabilidade real.
 

@@ -12,7 +12,7 @@
 
 ## TypeScript
 
-### Configuração Estrita
+### Configuraçêo Estrita
 
 ```json
 {
@@ -156,7 +156,7 @@ function UserProfile({ user }: { user: User | null }) {
   {isLoading ? 'Carregando...' : 'Enviar'}
 </button>
 
-// && para renderização condicional
+// && para renderizaçêo condicional
 {hasError && <ErrorMessage />}
 ```
 
@@ -191,7 +191,7 @@ function Button({ variant, disabled }: ButtonProps) {
 }
 ```
 
-### Organização de Classes
+### Organizaçêo de Classes
 
 1. Layout (display, position)
 2. Sizing (width, height, padding, margin)
@@ -381,14 +381,14 @@ describe('useAudio', () => {
 ## Comentários
 
 ```typescript
-// ✅ Comentar o "porquê", não o "o quê"
-// Delay para permitir animação de saída completar
+// ✅ Comentar o "porquê", nêo o "o quê"
+// Delay para permitir animaçêo de saída completar
 await new Promise(resolve => setTimeout(resolve, 300));
 
 // ✅ TODO com contexto
 // TODO(nmaldaner): Implementar cache de áudio após MVP
 
-// ❌ Não comentar o óbvio
+// ❌ Nêo comentar o óbvio
 // Incrementa o contador
 counter++;
 ```

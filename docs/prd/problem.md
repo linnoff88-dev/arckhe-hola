@@ -3,37 +3,37 @@
 ## Problemas Identificados
 
 ### 1. Plataformas Genéricas
-As plataformas existentes não são pensadas para crianças - são adaptações de conteúdo adulto com interface colorida.
+As plataformas existentes nêo sêo pensadas para crianças - sêo adaptações de conteúdo adulto com interface colorida.
 
-**Impacto:** Baixo engajamento, frustração, desistência
+**Impacto:** Baixo engajamento, frustraçêo, desistência
 
 ### 2. Aprendizado Fragmentado
-Vocabulário solto, sem contexto narrativo, sem progressão clara.
+Vocabulário solto, sem contexto narrativo, sem progressêo clara.
 
-**Impacto:** Crianças não retêm o aprendizado, não conseguem usar o idioma
+**Impacto:** Crianças nêo retêm o aprendizado, nêo conseguem usar o idioma
 
 ### 3. Falta de Prova de Progresso
-Pais não conseguem ver claramente o que o filho está aprendendo.
+Pais nêo conseguem ver claramente o que o filho está aprendendo.
 
 **Impacto:** Cancelamento de assinatura, desconfiança no produto
 
-### 4. Baixa Retenção Infantil
+### 4. Baixa Retençêo Infantil
 Crianças enjoam rápido de apps educacionais monótonos.
 
-**Impacto:** Churn alto, CAC não se paga
+**Impacto:** Churn alto, CAC nêo se paga
 
 ### 5. Métodos Frios e Pouco Afetivos
-Foco excessivo em gamificação, sem construção de vínculo emocional.
+Foco excessivo em gamificaçêo, sem construçêo de vínculo emocional.
 
-**Impacto:** Aprendizado superficial, sem motivação intrínseca
+**Impacto:** Aprendizado superficial, sem motivaçêo intrínseca
 
 ### 6. Custo Alto de Aulas ao Vivo
-Aulas particulares ou em escolas de idiomas são caras para a maioria das famílias.
+Aulas particulares ou em escolas de idiomas sêo caras para a maioria das famílias.
 
-**Impacto:** Exclusão de grande parte do mercado potencial
+**Impacto:** Exclusêo de grande parte do mercado potencial
 
 ### 7. Riscos de Segurança
-Plataformas abertas com chat, anúncios ou conteúdo não moderado.
+Plataformas abertas com chat, anúncios ou conteúdo nêo moderado.
 
 **Impacto:** Pais relutam em deixar crianças usarem sozinhas
 
@@ -41,17 +41,17 @@ Plataformas abertas com chat, anúncios ou conteúdo não moderado.
 
 Criar um produto que resolve todos esses problemas simultaneamente:
 
-| Problema | Solução Hola |
+| Problema | Soluçêo Hola |
 |----------|--------------|
-| Plataformas genéricas | Produto 100% infantil desde a concepção |
-| Aprendizado fragmentado | Trilhas com narrativa e progressão |
+| Plataformas genéricas | Produto 100% infantil desde a concepçêo |
+| Aprendizado fragmentado | Trilhas com narrativa e progressêo |
 | Falta de prova | Relatórios simples para pais |
-| Baixa retenção | Personagem guia + histórias contínuas |
-| Método frio | Afeto, repetição previsível, celebração |
-| Custo alto | Assinatura acessível (fração do presencial) |
+| Baixa retençêo | Personagem guia + histórias contínuas |
+| Método frio | Afeto, repetiçêo previsível, celebraçêo |
+| Custo alto | Assinatura acessível (fraçêo do presencial) |
 | Segurança | Ambiente fechado, sem chat, sem anúncios |
 
-## Validação do Problema
+## Validaçêo do Problema
 
 ### Pesquisa de Mercado
 - Mercado EdTech Brasil: US$ 5,41 bilhões (2024)

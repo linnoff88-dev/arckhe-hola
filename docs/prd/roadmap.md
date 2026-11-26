@@ -1,6 +1,6 @@
 # Roadmap do Produto
 
-## Visão de Longo Prazo
+## Visêo de Longo Prazo
 
 ```
 2026 Q1          2026 Q2          2026 Q3          2026 Q4          2027+
@@ -25,7 +25,7 @@ Criar uma prova de conceito funcional que valide engajamento infantil e interess
 
 | Semana | Entrega | Status |
 |--------|---------|--------|
-| 1 | Definição do personagem guia | Pendente |
+| 1 | Definiçêo do personagem guia | Pendente |
 | 1 | Design system infantil | Pendente |
 | 2 | Estrutura de trilha (5 aulas) | Pendente |
 | 2 | Conteúdo tema 1: Animais | Pendente |
@@ -41,8 +41,8 @@ Criar uma prova de conceito funcional que valide engajamento infantil e interess
 - [ ] Criança completa pelo menos 3 aulas
 - [ ] Criança pede para continuar
 - [ ] Pais demonstram interesse em pagar
-- [ ] Taxa de conclusão > 60%
-- [ ] Sessão média > 5 minutos
+- [ ] Taxa de conclusêo > 60%
+- [ ] Sessêo média > 5 minutos
 
 ### Conteúdo MVP - Tema: Animais
 
@@ -52,28 +52,28 @@ Criar uma prova de conceito funcional que valide engajamento infantil e interess
 | 2 | Animais selvagens | león, elefante, mono, jirafa, tigre |
 | 3 | Animais do mar | pez, ballena, delfín, tiburón, tortuga |
 | 4 | Insetos e pequenos | mariposa, abeja, hormiga, araña, caracol |
-| 5 | Revisão e jogo final | Todos os anteriores |
+| 5 | Revisêo e jogo final | Todos os anteriores |
 
 ---
 
-## Fase 2: Validação (Mês 2-3)
+## Fase 2: Validaçêo (Mês 2-3)
 
 ### Objetivo
 Validar product-market fit com primeiros usuários pagantes.
 
 ### Entregas
 
-| Item | Descrição |
+| Item | Descriçêo |
 |------|-----------|
-| Landing page | Página de conversão com proposta de valor |
+| Landing page | Página de conversêo com proposta de valor |
 | Onboarding | Fluxo de cadastro simplificado |
-| Pagamento | Integração com gateway (Stripe/PagSeguro) |
+| Pagamento | Integraçêo com gateway (Stripe/PagSeguro) |
 | Tema 2 | Novo tema: Cores e Números |
 | Tema 3 | Novo tema: Família |
-| Analytics | Implementação de métricas |
+| Analytics | Implementaçêo de métricas |
 | Depoimentos | Coleta de feedback estruturado |
 
-### Modelo de Monetização (Teste)
+### Modelo de Monetizaçêo (Teste)
 
 | Plano | Preço | Inclui |
 |-------|-------|--------|
@@ -96,21 +96,21 @@ Expandir base de usuários e conteúdo.
 
 ### Entregas
 
-| Item | Descrição |
+| Item | Descriçêo |
 |------|-----------|
 | Nível 2: Conectar | Novo nível com frases e histórias |
 | Temas 4-6 | Comida, Casa, Escola |
 | Rotina sugerida | Feature de 15min/3x semana |
-| Certificados | Certificados de conclusão por nível |
-| App mobile | PWA otimizado para instalação |
+| Certificados | Certificados de conclusêo por nível |
+| App mobile | PWA otimizado para instalaçêo |
 | Relatórios avançados | Painel completo para pais |
 
 ### Marketing
 
-| Canal | Ação |
+| Canal | Açêo |
 |-------|------|
 | Orgânico | Conteúdo em redes sociais (reels, stories) |
-| Influencers | Parceria com mães influenciadoras |
+| Influencers | Parceria com mêes influenciadoras |
 | SEO | Blog com conteúdo educacional |
 | Referral | Programa "Indique e ganhe" |
 
@@ -122,18 +122,18 @@ Expandir base de usuários e conteúdo.
 
 ---
 
-## Fase 4: Expansão B2B (Mês 4-6)
+## Fase 4: Expansêo B2B (Mês 4-6)
 
 ### Objetivo
 Entrar no mercado escolar com proposta piloto.
 
 ### Entregas
 
-| Item | Descrição |
+| Item | Descriçêo |
 |------|-----------|
-| Versão escolas | Ambiente multi-aluno |
+| Versêo escolas | Ambiente multi-aluno |
 | Painel professor | Dashboard de turma |
-| Alinhamento BNCC | Documentação curricular |
+| Alinhamento BNCC | Documentaçêo curricular |
 | Material apoio | Guia para professores |
 | Licenciamento | Sistema de licenças por aluno |
 | Piloto | 3-5 escolas piloto gratuitas |
@@ -150,22 +150,22 @@ Entrar no mercado escolar com proposta piloto.
 - [ ] 5 escolas em piloto
 - [ ] 2 contratos fechados
 - [ ] NPS escolar > 60
-- [ ] Renovação > 70%
+- [ ] Renovaçêo > 70%
 
 ---
 
-## Fase 5: Consolidação (Mês 6-12)
+## Fase 5: Consolidaçêo (Mês 6-12)
 
 ### Objetivo
-Consolidar posição no mercado e preparar para escala.
+Consolidar posiçêo no mercado e preparar para escala.
 
 ### Entregas
 
-| Item | Descrição |
+| Item | Descriçêo |
 |------|-----------|
-| Nível 3: Expressar | Conversação e produção |
+| Nível 3: Expressar | Conversaçêo e produçêo |
 | App nativo | iOS e Android |
-| IA personalização | Ajuste de dificuldade adaptativo |
+| IA personalizaçêo | Ajuste de dificuldade adaptativo |
 | Novos idiomas | Inglês (replicar modelo) |
 | Time comercial | Vendas B2B estruturadas |
 | Investimento | Rodada seed |
@@ -187,7 +187,7 @@ Consolidar posição no mercado e preparar para escala.
 - [ ] Modo offline completo
 - [ ] Reconhecimento de voz
 - [ ] Mais personagens/temas
-- [ ] Integração calendário familiar
+- [ ] Integraçêo calendário familiar
 - [ ] White-label para escolas
 
 ### Média Prioridade
@@ -200,16 +200,16 @@ Consolidar posição no mercado e preparar para escala.
 - [ ] Realidade aumentada
 - [ ] Chatbot tutor
 - [ ] Certificações oficiais
-- [ ] Versão para adultos
+- [ ] Versêo para adultos
 
 ---
 
 ## Riscos e Mitigações
 
-| Risco | Probabilidade | Impacto | Mitigação |
+| Risco | Probabilidade | Impacto | Mitigaçêo |
 |-------|---------------|---------|-----------|
-| Baixa retenção | Média | Alto | Foco em narrativa e novidade constante |
+| Baixa retençêo | Média | Alto | Foco em narrativa e novidade constante |
 | CAC muito alto | Média | Alto | Priorizar orgânico e referral |
 | Desenvolvimento lento | Baixa | Médio | MVP mínimo, iterar rápido |
-| Concorrente forte entra | Baixa | Alto | Diferenciação por localização |
-| Escolas não adotam | Média | Médio | Piloto gratuito convincente |
+| Concorrente forte entra | Baixa | Alto | Diferenciaçêo por localizaçêo |
+| Escolas nêo adotam | Média | Médio | Piloto gratuito convincente |

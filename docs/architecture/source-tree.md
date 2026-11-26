@@ -1,6 +1,6 @@
 # Estrutura do Código-Fonte
 
-## Visão Geral
+## Visêo Geral
 
 ```
 hola/
@@ -18,7 +18,7 @@ hola/
 ├── src/
 │   ├── main.tsx                # Entry point
 │   ├── App.tsx                 # Root component
-│   ├── router.tsx              # Configuração de rotas
+│   ├── router.tsx              # Configuraçêo de rotas
 │   │
 │   ├── components/             # Componentes reutilizáveis
 │   │   ├── ui/                 # Componentes de UI genéricos
@@ -44,7 +44,7 @@ hola/
 │   │       ├── Navigation.tsx
 │   │       └── index.ts
 │   │
-│   ├── pages/                  # Páginas da aplicação
+│   ├── pages/                  # Páginas da aplicaçêo
 │   │   ├── Home/
 │   │   │   ├── Home.tsx
 │   │   │   ├── Home.test.tsx
@@ -68,7 +68,7 @@ hola/
 │   │   ├── useAudio.ts         # Gerenciamento de áudio
 │   │   ├── useProgress.ts      # Progresso do usuário
 │   │   ├── useLesson.ts        # Dados da aula atual
-│   │   ├── useAuth.ts          # Autenticação
+│   │   ├── useAuth.ts          # Autenticaçêo
 │   │   └── index.ts
 │   │
 │   ├── stores/                 # Estado global (Zustand)
@@ -109,7 +109,7 @@ hola/
 │       ├── storage.ts          # Local storage
 │       └── index.ts
 │
-├── docs/                       # Documentação
+├── docs/                       # Documentaçêo
 │   ├── prd/                    # Product Requirements
 │   ├── architecture/           # Arquitetura técnica
 │   ├── stories/                # User stories
@@ -117,7 +117,7 @@ hola/
 │
 ├── tests/                      # Testes
 │   ├── unit/                   # Testes unitários
-│   ├── integration/            # Testes de integração
+│   ├── integration/            # Testes de integraçêo
 │   └── e2e/                    # Testes E2E
 │
 ├── .github/                    # GitHub configs
@@ -129,7 +129,7 @@ hola/
 ├── tailwind.config.js          # Tailwind config
 ├── tsconfig.json               # TypeScript config
 ├── package.json                # Dependencies
-└── README.md                   # Documentação principal
+└── README.md                   # Documentaçêo principal
 ```
 
 ---
@@ -138,7 +138,7 @@ hola/
 
 ### Arquivos
 
-| Tipo | Padrão | Exemplo |
+| Tipo | Padrêo | Exemplo |
 |------|--------|---------|
 | Componentes | PascalCase | `VocabularyCard.tsx` |
 | Hooks | camelCase com "use" | `useAudio.ts` |
@@ -149,7 +149,7 @@ hola/
 
 ### Código
 
-| Tipo | Padrão | Exemplo |
+| Tipo | Padrêo | Exemplo |
 |------|--------|---------|
 | Componentes | PascalCase | `VocabularyCard` |
 | Funções | camelCase | `playSound` |
@@ -159,13 +159,13 @@ hola/
 
 ---
 
-## Organização de Componentes
+## Organizaçêo de Componentes
 
 Cada componente segue a estrutura:
 
 ```
 ComponentName/
-├── ComponentName.tsx       # Implementação
+├── ComponentName.tsx       # Implementaçêo
 ├── ComponentName.test.tsx  # Testes (se necessário)
 ├── ComponentName.stories.tsx # Storybook (se necessário)
 └── index.ts                # Export

@@ -1,8 +1,8 @@
 # Tech Stack
 
-## Visão Geral
+## Visêo Geral
 
-| Camada | Tecnologia | Versão |
+| Camada | Tecnologia | Versêo |
 |--------|------------|--------|
 | Frontend | React | 18.x |
 | Linguagem | TypeScript | 5.x |
@@ -30,7 +30,7 @@
 - Hooks API moderna
 - Server Components (futuro)
 
-**Configuração:**
+**Configuraçêo:**
 ```json
 {
   "compilerOptions": {
@@ -45,10 +45,10 @@
 **Por que TypeScript:**
 - Type safety previne bugs
 - Melhor DX com autocomplete
-- Documentação inline
+- Documentaçêo inline
 - Refactoring seguro
 
-**Configuração estrita:**
+**Configuraçêo estrita:**
 ```json
 {
   "compilerOptions": {
@@ -65,7 +65,7 @@
 - Dev server instantâneo
 - HMR ultra-rápido
 - Build otimizado
-- Configuração simples
+- Configuraçêo simples
 - Suporte nativo ESM
 
 ### Tailwind CSS 3
@@ -77,7 +77,7 @@
 - Responsividade fácil
 - Dark mode pronto
 
-**Configuração customizada:**
+**Configuraçêo customizada:**
 ```javascript
 // tailwind.config.js
 module.exports = {
@@ -202,17 +202,17 @@ const useUserStore = create<UserState>((set) => ({
 | Ferramenta | Uso |
 |------------|-----|
 | ESLint | Linting |
-| Prettier | Formatação |
+| Prettier | Formataçêo |
 | Husky | Git hooks |
 | Vitest | Testes unitários |
 | Playwright | Testes E2E |
-| Storybook | Documentação de componentes |
+| Storybook | Documentaçêo de componentes |
 
 ---
 
 ## Dependências
 
-### Produção
+### Produçêo
 
 ```json
 {
@@ -254,11 +254,11 @@ const useUserStore = create<UserState>((set) => ({
 
 ## Alternativas Consideradas
 
-| Decisão | Escolhido | Alternativa | Por que não |
+| Decisêo | Escolhido | Alternativa | Por que nêo |
 |---------|-----------|-------------|-------------|
 | Bundler | Vite | Webpack | Mais complexo, DX pior |
 | Estado | Zustand | Redux | Overkill para MVP |
 | Styling | Tailwind | Styled Components | Runtime overhead |
 | Backend | Supabase | Firebase | PostgreSQL > Firestore |
-| Animação | Framer | GSAP | API mais complexa |
+| Animaçêo | Framer | GSAP | API mais complexa |
 | Áudio | Howler | Web Audio API | Mais baixo nível |

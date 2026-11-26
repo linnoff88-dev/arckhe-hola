@@ -24,7 +24,7 @@ export function Lesson() {
   if (!lesson) {
     return (
       <div className="min-h-screen flex items-center justify-center">
-        <p>Aula não encontrada</p>
+        <p>Aula nêo encontrada</p>
       </div>
     );
   }

@@ -7,27 +7,27 @@
 #### Perfil Demográfico
 - **Idade:** 6 a 12 anos
 - **Escolaridade:** 1º ao 6º ano do Ensino Fundamental
-- **Localização:** Brasil (foco inicial: Sul, Sudeste, Centro-Oeste)
+- **Localizaçêo:** Brasil (foco inicial: Sul, Sudeste, Centro-Oeste)
 
 #### Perfil Comportamental
 - Nativos digitais, familiarizados com tablets e smartphones
 - Preferem conteúdo visual e interativo
 - Attention span curto (5-10 minutos por atividade)
-- Motivados por recompensas visuais e progressão
+- Motivados por recompensas visuais e progressêo
 - Gostam de personagens e histórias
 
 #### Necessidades
-- Aprendizado divertido, não "aula"
+- Aprendizado divertido, nêo "aula"
 - Feedback positivo constante
-- Repetição previsível (conforto)
+- Repetiçêo previsível (conforto)
 - Autonomia para explorar
-- Celebração de conquistas
+- Celebraçêo de conquistas
 
 #### Frustrações com Soluções Atuais
 - Interfaces complexas
 - Conteúdo chato ou repetitivo demais
 - Falta de história/narrativa
-- Dificuldade muito alta (frustração)
+- Dificuldade muito alta (frustraçêo)
 
 ---
 
@@ -37,10 +37,10 @@
 - **Idade:** 28-45 anos
 - **Renda:** Classe B/C+ (R$ 5.000-20.000/mês familiar)
 - **Escolaridade:** Ensino superior completo
-- **Localização:** Capitais e cidades médias
+- **Localizaçêo:** Capitais e cidades médias
 
 #### Perfil Psicográfico
-- Valorizam educação como investimento
+- Valorizam educaçêo como investimento
 - Preocupados com futuro profissional dos filhos
 - Buscam atividades produtivas de tela
 - Dispostos a pagar por qualidade comprovada
@@ -49,20 +49,20 @@
 #### Necessidades
 - Saber que o filho está aprendendo de verdade
 - Conteúdo seguro e apropriado
-- Facilidade de uso (sem configuração complexa)
+- Facilidade de uso (sem configuraçêo complexa)
 - Custo-benefício claro
 - Flexibilidade de horários
 
 #### Frustrações
-- Apps que prometem e não entregam
+- Apps que prometem e nêo entregam
 - Dificuldade de acompanhar progresso
-- Preocupação com tempo de tela "perdido"
-- Culpa por não conseguir ensinar pessoalmente
+- Preocupaçêo com tempo de tela "perdido"
+- Culpa por nêo conseguir ensinar pessoalmente
 
 #### Gatilhos de Compra
-- Recomendação de outro pai
+- Recomendaçêo de outro pai
 - Criança pedindo para continuar
-- Demonstração clara de progresso
+- Demonstraçêo clara de progresso
 - Preço justo com período de teste
 
 ---
@@ -78,12 +78,12 @@
 - Conteúdo alinhado à BNCC
 - Relatórios de turma
 - Material de apoio para professores
-- Integração com calendário escolar
+- Integraçêo com calendário escolar
 - Suporte técnico
 
 #### Frustrações
-- Ferramentas genéricas não adaptadas ao Brasil
-- Dificuldade de implementação
+- Ferramentas genéricas nêo adaptadas ao Brasil
+- Dificuldade de implementaçêo
 - Falta de suporte pedagógico
 - Custo elevado de soluções enterprise
 
@@ -113,24 +113,24 @@
 
 ---
 
-### Persona 2: Mariana (Mãe)
+### Persona 2: Mariana (Mêe)
 
 **Idade:** 35 anos
-**Profissão:** Advogada
+**Profissêo:** Advogada
 **Renda familiar:** R$ 15.000/mês
 
-> "Quero que minha filha tenha oportunidades que eu não tive. Espanhol abre portas."
+> "Quero que minha filha tenha oportunidades que eu nêo tive. Espanhol abre portas."
 
 **Comportamento:**
 - Pesquisa muito antes de comprar
-- Lê reviews e pergunta em grupos de mães
+- Lê reviews e pergunta em grupos de mêes
 - Valoriza tempo de qualidade com a filha
 - Culpa por excesso de trabalho
 
 **O que a convence:**
 - Ver a filha engajada e feliz
 - Relatório mostrando palavras aprendidas
-- Depoimentos de outras mães
+- Depoimentos de outras mêes
 - Preço menor que 1 aula presencial/mês
 
 ---
@@ -141,11 +141,11 @@
 **Cargo:** Coordenador Pedagógico
 **Escola:** Particular, 500 alunos
 
-> "Precisamos de uma solução de espanhol que complemente nosso currículo sem sobrecarregar os professores."
+> "Precisamos de uma soluçêo de espanhol que complemente nosso currículo sem sobrecarregar os professores."
 
 **Comportamento:**
 - Conservador com novas tecnologias
-- Precisa de aprovação da direção
+- Precisa de aprovaçêo da direçêo
 - Valoriza suporte e treinamento
 - Foca em resultados mensuráveis
 

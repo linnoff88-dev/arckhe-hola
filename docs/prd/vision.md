@@ -1,8 +1,8 @@
-# Visão do Produto
+# Visêo do Produto
 
-## Declaração de Visão
+## Declaraçêo de Visêo
 
-Ser a principal plataforma de ensino de espanhol para crianças brasileiras, criando uma geração bilíngue através de experiências de aprendizado que as crianças amam e os pais confiam.
+Ser a principal plataforma de ensino de espanhol para crianças brasileiras, criando uma geraçêo bilíngue através de experiências de aprendizado que as crianças amam e os pais confiam.
 
 ## Objetivos Estratégicos
 
@@ -19,15 +19,15 @@ Ser a principal plataforma de ensino de espanhol para crianças brasileiras, cri
 ### Longo Prazo (24 meses)
 - 50.000 usuários ativos
 - Presença em 100+ escolas
-- Expansão para outros idiomas
+- Expansêo para outros idiomas
 
 ## Proposta de Valor
 
 ### Para Crianças
 - Aprendizado divertido com personagens cativantes
 - Jogos e recompensas que motivam
-- Progressão clara e celebração de conquistas
-- Sem pressão, no próprio ritmo
+- Progressêo clara e celebraçêo de conquistas
+- Sem pressêo, no próprio ritmo
 
 ### Para Pais
 - Visibilidade do progresso do filho
@@ -41,12 +41,12 @@ Ser a principal plataforma de ensino de espanhol para crianças brasileiras, cri
 - Guia para professores
 - Ambiente fechado e controlado
 
-## Diferenciação
+## Diferenciaçêo
 
 | Aspecto | Hola | Concorrentes |
 |---------|------|--------------|
 | Foco | 100% crianças brasileiras | Genérico/global |
-| Idioma | Espanhol nativo | Tradução do inglês |
-| Método | Narrativa + afeto | Gamificação pura |
+| Idioma | Espanhol nativo | Traduçêo do inglês |
+| Método | Narrativa + afeto | Gamificaçêo pura |
 | Cultura | Latino-americana | Genérica |
-| BNCC | Alinhado | Não aplicável |
+| BNCC | Alinhado | Nêo aplicável |

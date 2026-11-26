@@ -5,12 +5,12 @@ Este documento serve como base para qualquer pessoa criar um projeto de software
 
 ---
 
-## Visão Geral
+## Visêo Geral
 
 ```
 ┌─────────┐    ┌─────────┐    ┌─────────┐    ┌─────────┐    ┌─────────┐
 │  FASE 1 │───►│  FASE 2 │───►│  FASE 3 │───►│  FASE 4 │───►│  FASE 5 │
-│  IDEIA  │    │ PESQUISA│    │RELATÓRIO│    │VALIDAÇÃO│    │EXECUÇÃO │
+│  IDEIA  │    │ PESQUISA│    │RELATÓRIO│    │VALIDAÇêO│    │EXECUÇêO │
 └─────────┘    └─────────┘    └─────────┘    └─────────┘    └─────────┘
 ```
 
@@ -43,9 +43,9 @@ Produto: Hola - Plataforma de espanhol para crianças brasileiras
 Usuário: Crianças de 6 a 12 anos
 Comprador: Pais e escolas
 Problemas:
-1. Apps de idiomas não são feitos para crianças
-2. Pais não conseguem ver o progresso
-3. Aulas presenciais são caras
+1. Apps de idiomas nêo sêo feitos para crianças
+2. Pais nêo conseguem ver o progresso
+3. Aulas presenciais sêo caras
 ```
 
 ### Critério de Saída:
@@ -75,11 +75,11 @@ Problemas:
 
 ### Perguntas para responder:
 - Existe mercado para isso?
-- Por que alguém compraria de mim e não do concorrente?
+- Por que alguém compraria de mim e nêo do concorrente?
 - Qual é o tamanho da oportunidade?
 
 ### Critério de Saída:
-- [ ] Sei quem são meus concorrentes
+- [ ] Sei quem sêo meus concorrentes
 - [ ] Tenho um diferencial claro
 
 ---
@@ -89,22 +89,22 @@ Problemas:
 **Objetivo:** Documentar tudo para começar a construir.
 
 ### O que fazer:
-1. Escreva o relatório do projeto (visão completa)
+1. Escreva o relatório do projeto (visêo completa)
 2. Defina as funcionalidades do MVP
 3. Crie as instruções técnicas (prompt/spec)
-4. Liste o que NÃO fazer no início
+4. Liste o que NêO fazer no início
 
 ### Entregável - Relatório:
 ```markdown
 # RELATÓRIO DO PROJETO
 
-## 1. Visão Geral
+## 1. Visêo Geral
 [O que é e para quem]
 
 ## 2. Problema
 [O que resolve]
 
-## 3. Solução
+## 3. Soluçêo
 [Como resolve]
 
 ## 4. Público-Alvo
@@ -113,7 +113,7 @@ Problemas:
 ## 5. Funcionalidades MVP
 [Lista mínima para validar]
 
-## 6. O que NÃO fazer agora
+## 6. O que NêO fazer agora
 [Evitar scope creep]
 
 ## 7. Métricas de Sucesso
@@ -122,7 +122,7 @@ Problemas:
 
 ### Entregável - Instruções Técnicas:
 ```markdown
-# INSTRUÇÕES PARA CONSTRUÇÃO
+# INSTRUÇÕES PARA CONSTRUÇêO
 
 ## Stack Tecnológico
 [Tecnologias escolhidas]
@@ -144,7 +144,7 @@ Problemas:
 
 ---
 
-## FASE 4: VALIDAÇÃO
+## FASE 4: VALIDAÇêO
 
 **Objetivo:** Criticar o projeto antes de construir.
 
@@ -154,11 +154,11 @@ Problemas:
 3. Identifique riscos e lacunas
 4. Valide com potenciais usuários (se possível)
 
-### Checklist de Validação:
+### Checklist de Validaçêo:
 
 **Conceito:**
 - [ ] O problema é real?
-- [ ] A solução faz sentido?
+- [ ] A soluçêo faz sentido?
 - [ ] O diferencial é claro?
 
 **Mercado:**
@@ -181,7 +181,7 @@ Problemas:
 | Aspecto | Score (1-10) | Comentário |
 |---------|--------------|------------|
 | Problema real | | |
-| Solução adequada | | |
+| Soluçêo adequada | | |
 | Timing de mercado | | |
 | Viabilidade técnica | | |
 | Viabilidade financeira | | |
@@ -201,7 +201,7 @@ Problemas:
 
 ---
 
-## FASE 5: EXECUÇÃO
+## FASE 5: EXECUÇêO
 
 **Objetivo:** Construir e lançar o MVP.
 
@@ -211,7 +211,7 @@ Problemas:
 3. Teste com usuários reais
 4. Colete feedback e itere
 
-### Estrutura de Execução:
+### Estrutura de Execuçêo:
 
 ```
 Semana 1-2: Setup + Core
@@ -230,7 +230,7 @@ Semana 5-6: Teste + Lançamento
 └── Lançamento MVP
 ```
 
-### Checklist de Execução:
+### Checklist de Execuçêo:
 
 **Setup:**
 - [ ] Repositório criado
@@ -244,7 +244,7 @@ Semana 5-6: Teste + Lançamento
 
 **Qualidade:**
 - [ ] Funciona em mobile
-- [ ] Não tem bugs críticos
+- [ ] Nêo tem bugs críticos
 - [ ] Performance aceitável
 
 **Lançamento:**
@@ -271,22 +271,22 @@ FASE 2: PESQUISA       → "Faz sentido fazer?"
 FASE 3: RELATÓRIO      → "Como vou fazer?"
          │
          ▼
-FASE 4: VALIDAÇÃO      → "Está bom o plano?"
+FASE 4: VALIDAÇêO      → "Está bom o plano?"
          │
          ▼
-FASE 5: EXECUÇÃO       → "Fazendo!"
+FASE 5: EXECUÇêO       → "Fazendo!"
 ```
 
 ---
 
 ## Dicas Importantes
 
-### O que NÃO fazer:
+### O que NêO fazer:
 - Pular fases
 - Construir sem documentar
 - Fazer tudo de uma vez
 - Ignorar feedback
-- Buscar perfeição no MVP
+- Buscar perfeiçêo no MVP
 
 ### O que SEMPRE fazer:
 - Começar pequeno
@@ -320,16 +320,16 @@ Para começar um projeto agora, copie e preencha:
   1.
   2.
   3.
-- NÃO inclui:
+- NêO inclui:
   1.
   2.
 
-## FASE 4 - VALIDAÇÃO
+## FASE 4 - VALIDAÇêO
 - Score: /10
 - Principal risco:
-- Mitigação:
+- Mitigaçêo:
 
-## FASE 5 - EXECUÇÃO
+## FASE 5 - EXECUÇêO
 - [ ] Semana 1:
 - [ ] Semana 2:
 - [ ] Semana 3:

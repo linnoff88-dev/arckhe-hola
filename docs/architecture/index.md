@@ -1,19 +1,19 @@
 # Arquitetura Técnica - Hola
 
-**Versão:** 1.0
+**Versêo:** 1.0
 **Data:** Janeiro 2026
 **Status:** Draft
 
 ## Índice
 
-1. [Visão Geral](#visão-geral)
+1. [Visêo Geral](#visêo-geral)
 2. [Tech Stack](./tech-stack.md)
 3. [Estrutura de Código](./source-tree.md)
 4. [Padrões de Código](./coding-standards.md)
 5. [Fluxos Principais](./flows.md)
 6. [Modelo de Dados](./data-model.md)
 
-## Visão Geral
+## Visêo Geral
 
 ### Princípios Arquiteturais
 
@@ -21,7 +21,7 @@
 2. **Mobile-first** - Otimizado para tablets e smartphones
 3. **Offline-ready** - Arquitetura preparada para funcionar offline (futuro)
 4. **Escalável** - Estrutura que suporta crescimento sem reescrita
-5. **Seguro** - Proteção de dados de crianças desde o design
+5. **Seguro** - Proteçêo de dados de crianças desde o design
 
 ### Diagrama de Alto Nível
 
@@ -61,9 +61,9 @@
 
 ### Decisões Arquiteturais
 
-| Decisão | Escolha | Justificativa |
+| Decisêo | Escolha | Justificativa |
 |---------|---------|---------------|
-| Frontend | React + TypeScript | Ecossistema maduro, type safety, componentização |
+| Frontend | React + TypeScript | Ecossistema maduro, type safety, componentizaçêo |
 | Bundler | Vite | Rápido, moderno, boa DX |
 | Styling | Tailwind CSS | Produtividade, consistência, bundle pequeno |
 | Animações | Framer Motion | API declarativa, performance |
@@ -110,7 +110,7 @@ User ← Component ← State Update ← Response
 ### Segurança
 
 - HTTPS em todas as comunicações
-- JWT para autenticação
+- JWT para autenticaçêo
 - Dados de crianças isolados
 - Sem coleta de dados desnecessários
 - LGPD compliance desde o design

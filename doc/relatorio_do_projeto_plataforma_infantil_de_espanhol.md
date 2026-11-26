@@ -3,7 +3,7 @@
 
 ---
 
-## 1. VISÃO GERAL DO PROJETO
+## 1. VISêO GERAL DO PROJETO
 
 **Objetivo:**  
 Criar uma plataforma de ensino de espanhol para crianças, focada em aprendizado lúdico, progressivo e seguro, que encante as crianças e gere confiança suficiente para que pais e escolas comprem.
@@ -17,10 +17,10 @@ Criar uma plataforma de ensino de espanhol para crianças, focada em aprendizado
 ## 2. PROBLEMA DE MERCADO
 
 ### Problemas atuais identificados:
-- Plataformas genéricas, não pensadas para crianças
+- Plataformas genéricas, nêo pensadas para crianças
 - Aprendizado fragmentado (vocabulário solto)
 - Falta de prova clara de progresso para os pais
-- Baixa retenção infantil
+- Baixa retençêo infantil
 - Métodos frios, pouco afetivos
 - Custo alto de aulas ao vivo
 - Riscos de segurança em plataformas abertas
@@ -30,10 +30,10 @@ Criar uma plataforma de ensino de espanhol para crianças, focada em aprendizado
 ## 3. OPORTUNIDADE
 
 Criar um produto:
-- 100% infantil (não adaptação de adulto)
+- 100% infantil (nêo adaptaçêo de adulto)
 - Guiado por personagens e histórias
-- Com progressão clara em níveis
-- Que equilibre tela + ação + fala
+- Com progressêo clara em níveis
+- Que equilibre tela + açêo + fala
 - Com relatórios simples para pais
 - Viável tecnicamente com recursos atuais (IA + plataformas prontas)
 
@@ -60,7 +60,7 @@ Trilhas de aprendizagem infantil (jornadas), com começo, meio e fim.
 **Características:**
 - Personagem fixo (guia)
 - Missões curtas
-- Repetição previsível
+- Repetiçêo previsível
 - Recompensas visuais
 - Simplicidade extrema
 
@@ -75,8 +75,8 @@ Familiaridade com o espanhol de forma natural.
 
 **Conteúdo:**
 - Sons e palavras básicas
-- Associação imagem + som
-- Repetição guiada
+- Associaçêo imagem + som
+- Repetiçêo guiada
 - Jogos simples
 - 1 personagem
 - 1 tema central
@@ -95,7 +95,7 @@ Familiaridade com o espanhol de forma natural.
 ### NÍVEL 2 — CONECTAR (ASSINATURA FAMÍLIAS)
 
 **Objetivo:**  
-Compreensão e uso inicial do idioma.
+Compreensêo e uso inicial do idioma.
 
 **Conteúdo:**
 - Frases curtas
@@ -120,7 +120,7 @@ Uso funcional do espanhol em contexto.
 
 **Conteúdo:**
 - Situações reais
-- Produção oral básica
+- Produçêo oral básica
 - Atividades criativas
 
 **Produto B2B:**
@@ -135,10 +135,10 @@ Uso funcional do espanhol em contexto.
 
 - Produto 100% infantil
 - Método pedagógico claro
-- Experiência guiada (não solta)
-- IA invisível (apoio, não protagonista)
+- Experiência guiada (nêo solta)
+- IA invisível (apoio, nêo protagonista)
 - Relatórios para pais
-- Afeto, narrativa e repetição
+- Afeto, narrativa e repetiçêo
 - Simplicidade operacional
 
 ---
@@ -148,17 +148,17 @@ Uso funcional do espanhol em contexto.
 - Personagens recorrentes
 - Histórias contínuas
 - Jogos simples
-- Repetição previsível
+- Repetiçêo previsível
 - Reconhecimento visual
-- Fazer (falar, cantar, mover), não apenas assistir
+- Fazer (falar, cantar, mover), nêo apenas assistir
 
 ---
 
 ## 9. PRINCIPAIS RISCOS (E COMO MITIGAR)
 
-| Risco | Mitigação |
+| Risco | Mitigaçêo |
 |-----|----------|
-| Baixa retenção | Aulas curtas + narrativa |
+| Baixa retençêo | Aulas curtas + narrativa |
 | Desconfiança dos pais | Relatórios claros |
 | Sobrecarga da criadora | Começar pequeno |
 | Produto confuso | Simplicidade radical |
@@ -180,7 +180,7 @@ Uso funcional do espanhol em contexto.
 
 ### Mês 3
 - Estrutura de assinatura
-- Expansão de conteúdo
+- Expansêo de conteúdo
 
 ### Mês 4+
 - Proposta para escolas
@@ -188,13 +188,13 @@ Uso funcional do espanhol em contexto.
 
 ---
 
-## 11. O QUE NÃO FAZER NO INÍCIO
+## 11. O QUE NêO FAZER NO INÍCIO
 
 - App próprio
 - Conteúdo para todas as idades
 - Marketing pago agressivo
 - Funcionalidades complexas
-- Comparação direta com grandes plataformas
+- Comparaçêo direta com grandes plataformas
 
 ---
 
@@ -204,7 +204,7 @@ Uso funcional do espanhol em contexto.
 
 ---
 
-## 13. CONCLUSÃO
+## 13. CONCLUSêO
 
 O projeto é:
 - Pedagogicamente sólido
@@ -213,4 +213,4 @@ O projeto é:
 - Emocionalmente conectado às crianças
 - Confiável para pais e escolas
 
-O sucesso não está na tecnologia, mas na experiência, no método e na relação de confiança construída.
+O sucesso nêo está na tecnologia, mas na experiência, no método e na relaçêo de confiança construída.

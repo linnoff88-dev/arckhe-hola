@@ -1,43 +1,43 @@
-# Requisitos Não-Funcionais
+# Requisitos Nêo-Funcionais
 
 ## Performance
 
 ### RNF001 - Tempo de Carregamento
 - Primeira carga: < 3 segundos em 4G
-- Navegação entre telas: < 500ms
+- Navegaçêo entre telas: < 500ms
 - Carregamento de áudio: < 1 segundo
 
 ### RNF002 - Responsividade
 - Funcionar em tablets (768px+)
 - Funcionar em smartphones (360px+)
-- Orientação: portrait e landscape
+- Orientaçêo: portrait e landscape
 - Touch-friendly em todas as interações
 
 ### RNF003 - Offline (Futuro)
 - Aulas já acessadas devem funcionar offline
-- Sincronização automática ao reconectar
+- Sincronizaçêo automática ao reconectar
 - Indicador visual de modo offline
 
 ---
 
 ## Segurança
 
-### RNF004 - Proteção de Dados
+### RNF004 - Proteçêo de Dados
 - Compliance com LGPD
 - Dados de crianças especialmente protegidos
 - Criptografia em trânsito (HTTPS)
 - Criptografia em repouso para dados sensíveis
 
 ### RNF005 - Ambiente Seguro
-- Sem chat ou comunicação entre usuários
+- Sem chat ou comunicaçêo entre usuários
 - Sem anúncios de terceiros
 - Sem links externos
 - Sem coleta de dados desnecessários
 
 ### RNF006 - Controle Parental
 - PIN/senha para área de responsáveis
-- Não expor informações de progresso sem autenticação
-- Opção de limitar tempo de uso (futuro)
+- Nêo expor informações de progresso sem autenticaçêo
+- Opçêo de limitar tempo de uso (futuro)
 
 ---
 
@@ -51,14 +51,14 @@
 
 ### RNF008 - Simplicidade
 - Máximo 2 cliques para iniciar aula
-- Navegação intuitiva sem instrução
+- Navegaçêo intuitiva sem instruçêo
 - Consistência visual em todas as telas
 - Sem popups ou interrupções
 
 ### RNF009 - Feedback
-- Toda ação deve ter feedback visual
+- Toda açêo deve ter feedback visual
 - Sons para acertos e encorajamento
-- Animações suaves (não distraem)
+- Animações suaves (nêo distraem)
 - Estados claros (loading, sucesso, erro)
 
 ---
@@ -67,12 +67,12 @@
 
 ### RNF010 - Disponibilidade
 - Uptime: 99.5% (MVP)
-- Janela de manutenção: fora do horário pico (6h-22h)
+- Janela de manutençêo: fora do horário pico (6h-22h)
 - Monitoramento de erros em tempo real
 
-### RNF011 - Recuperação
+### RNF011 - Recuperaçêo
 - Salvar progresso automaticamente
-- Não perder progresso em caso de crash
+- Nêo perder progresso em caso de crash
 - Retomar do ponto onde parou
 
 ---
@@ -84,7 +84,7 @@
 - Arquitetura preparada para escalar horizontalmente
 - CDN para assets estáticos
 
-### RNF013 - Evolução
+### RNF013 - Evoluçêo
 - Código modular para adicionar novos níveis
 - Sistema de conteúdo extensível
 - API preparada para app mobile futuro
@@ -128,8 +128,8 @@
 
 ### RNF018 - Analytics
 - Eventos de uso (aulas iniciadas, completadas)
-- Tempo de sessão
-- Taxa de conclusão por aula
+- Tempo de sessêo
+- Taxa de conclusêo por aula
 - Erros e crashes
 
 ### RNF019 - Alertas

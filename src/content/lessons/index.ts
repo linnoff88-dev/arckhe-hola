@@ -72,7 +72,7 @@ export const lessons: Lesson[] = [
     words: [
       {
         spanish: 'León',
-        portuguese: 'Leão',
+        portuguese: 'Leêo',
         image: '/images/vocabulary/leon.png',
         audio: '/audio/vocabulary/leon.mp3',
       },
@@ -133,7 +133,7 @@ export const lessons: Lesson[] = [
       },
       {
         spanish: 'Tiburón',
-        portuguese: 'Tubarão',
+        portuguese: 'Tubarêo',
         image: '/images/vocabulary/tiburon.png',
         audio: '/audio/vocabulary/tiburon.mp3',
       },
@@ -195,7 +195,7 @@ export const lessons: Lesson[] = [
   },
   {
     id: 'lesson-5',
-    title: 'Revisão Final',
+    title: 'Revisêo Final',
     description: 'Teste tudo o que você aprendeu!',
     icon: '🏆',
     words: [
@@ -207,7 +207,7 @@ export const lessons: Lesson[] = [
       },
       {
         spanish: 'León',
-        portuguese: 'Leão',
+        portuguese: 'Leêo',
         image: '/images/vocabulary/leon.png',
         audio: '/audio/vocabulary/leon.mp3',
       },
