@@ -205,7 +205,7 @@ O Hola êÂ© organizado em 3 nêÂ­veis progressivos:
 ## Estrutura do Projeto
 
 ```
-hola/
+arckhe-hola/
 ê¢âÅê¢ââ¬ê¢ââ¬ public/
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ images/
 ê¢ââ       ê¢ââê¢ââ¬ê¢ââ¬ logo-hola.png          # Logo do projeto
