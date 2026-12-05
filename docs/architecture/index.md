@@ -10,8 +10,8 @@
 2. [Tech Stack](./tech-stack.md)
 3. [Estrutura de Código](./source-tree.md)
 4. [Padrões de Código](./coding-standards.md)
-5. [Fluxos Principais](./flows.md)
-6. [Modelo de Dados](./data-model.md)
+5. [Fluxos Principais](https://linnoff88-dev.github.io/arckhe-hola/)
+6. [Modelo de Dados](https://linnoff88-dev.github.io/arckhe-hola/)
 
 ## Visêo Geral
 
